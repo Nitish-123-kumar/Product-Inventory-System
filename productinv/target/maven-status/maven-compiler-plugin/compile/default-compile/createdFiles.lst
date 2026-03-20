@@ -1,0 +1,5 @@
+com\demo\productinv\repository\ProductRepository.class
+com\demo\productinv\service\ProductService.class
+com\demo\productinv\controller\ProductController.class
+com\demo\productinv\ProductinvApplication.class
+com\demo\productinv\model\Product.class
